@@ -1,3 +1,4 @@
+import App from "../App";
 import "./Header.css";
 
 function Header() {
@@ -17,3 +18,5 @@ function Header() {
     </header>
   );
 }
+
+export default Header;
